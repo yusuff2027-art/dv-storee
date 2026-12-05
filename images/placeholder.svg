@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-label="D&amp;V STORE — фото товара скоро появится">
+  <rect width="600" height="600" fill="#16181a"/>
+  <rect x="18" y="18" width="564" height="564" fill="none" stroke="#9c6b1f" stroke-width="2" opacity="0.6"/>
+  <text x="300" y="285" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="96" fill="#9c6b1f" opacity="0.85">D&amp;V</text>
+  <text x="300" y="345" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#f2f3f0" opacity="0.75" letter-spacing="3">STORE</text>
+  <text x="300" y="410" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#f2f3f0" opacity="0.55">Фото товара уточняйте в салоне</text>
+</svg>
