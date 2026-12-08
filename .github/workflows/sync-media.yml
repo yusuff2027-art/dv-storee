@@ -1,0 +1,66 @@
+name: Sync D&V store/stock media from live Pages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-media:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: feature/new-site
+          fetch-depth: 1
+
+      - name: Collect media file list
+        run: |
+          set -euo pipefail
+          printf '%s\n' \
+            images/store/banner_new_devices.jpg \
+            images/store/banner_new_devices_sq.jpg \
+            images/store/banner_new_showcase_sq.jpg \
+            images/stock/banner_new_devices_mix_1920x720.jpg \
+            images/stock/banner_new_devices_mix_600x600.jpg \
+            images/stock/banner_new_devices_mix_alt_commons_1920x720.jpg \
+            images/stock/banner_new_devices_mix_alt_commons_600x600.jpg \
+            images/stock/banner_new_devices_mix_alt_pexels_32702922_1920x720.jpg \
+            images/stock/banner_new_devices_mix_alt_pexels_32702922_600x600.jpg > /tmp/extra.txt
+          {
+            git ls-files 'images/store/*' 'images/stock/*' || true
+            cat /tmp/extra.txt
+          } | sort -u > /tmp/media.txt
+          echo "media files: $(wc -l < /tmp/media.txt)"
+
+      - name: Download media from live Pages build
+        run: |
+          set -euo pipefail
+          BASE=https://dv-store.ru
+          while read -r f; do
+            [ -z "$f" ] && continue
+            mkdir -p "$(dirname "$f")"
+            if ! curl -fsSL "$BASE/$f" -o "$f"; then
+              echo "not available on live, keeping repo copy: $f"
+              git checkout -- "$f" 2>/dev/null || rm -f "$f"
+              continue
+            fi
+            sz=$(wc -c < "$f")
+            if [ "$sz" -lt 100 ]; then echo "too small: $f ($sz)"; exit 1; fi
+            echo "fetched $f ($sz bytes)"
+          done < /tmp/media.txt
+
+      - name: Commit
+        run: |
+          git config user.name "spru-bot"
+          git config user.email "spru-bot@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "no changes"
+          else
+            git commit -m "chore: sync store and stock media from live Pages"
+            git pull --rebase origin feature/new-site
+            git push origin feature/new-site
+          fi

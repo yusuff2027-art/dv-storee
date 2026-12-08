@@ -1,9 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-    <url>
-        <loc>https://dv-store.ru/</loc>
-    </url>
-
+    <url><loc>https://dv-store.ru/</loc></url>
+    <url><loc>https://dv-store.ru/akcii.html</loc></url>
+    <url><loc>https://dv-store.ru/uslugi.html</loc></url>
+    <url><loc>https://dv-store.ru/catalog/smartfony.html</loc></url>
+    <url><loc>https://dv-store.ru/catalog/planshety.html</loc></url>
+    <url><loc>https://dv-store.ru/catalog/aksessuary.html</loc></url>
+    <url><loc>https://dv-store.ru/catalog/bu.html</loc></url>
+    <url><loc>https://dv-store.ru/catalog/vse-modeli.html</loc></url>
+    <url><loc>https://dv-store.ru/catalog/chasy-naushniki-kamery.html</loc></url>
+    <url><loc>https://dv-store.ru/catalog/igrovye-pristavki.html</loc></url>
+    <url><loc>https://dv-store.ru/catalog/noutbuki-kompyutery.html</loc></url>
+    <url><loc>https://dv-store.ru/catalog/tovary-dlya-doma.html</loc></url>
+    <url><loc>https://dv-store.ru/catalog/krasota-i-zdorove.html</loc></url>
+    <url><loc>https://dv-store.ru/docs/privacy.html</loc></url>
+    <url><loc>https://dv-store.ru/docs/terms.html</loc></url>
+    <url><loc>https://dv-store.ru/docs/consent.html</loc></url>
 </urlset>

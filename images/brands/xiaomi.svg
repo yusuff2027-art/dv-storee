@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-label="Xiaomi">
+  <rect width="600" height="600" fill="#f4f5f7"/>
+  <rect x="12" y="12" width="576" height="576" fill="none" stroke="#d8dbe0" stroke-width="2" rx="28"/>
+  <circle cx="300" cy="245" r="78" fill="#ff6900" opacity="0.12"/>
+  <text x="300" y="262" font-family="Helvetica,Arial,sans-serif" font-size="58" font-weight="700" fill="#ff6900" text-anchor="middle">X</text>
+  <text x="300" y="392" font-family="Helvetica,Arial,sans-serif" font-size="42" font-weight="600" fill="#1d1d1f" text-anchor="middle">Xiaomi</text>
+  <text x="300" y="438" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#7a7f87" text-anchor="middle">D&amp;V STORE — цена по рынку</text>
+</svg>

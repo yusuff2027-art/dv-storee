@@ -1,0 +1,82 @@
+[
+  {
+    "scope": "illustration",
+    "file": "images/illustr/hero_iphone_dark.jpg",
+    "category": "Первый экран (hero)",
+    "source": "https://www.pexels.com/photo/3981749/",
+    "author": "Alan Quirván",
+    "license": "Pexels License",
+    "content": "Смартфон, камера и наушники в тёмной студийной раскладке на чёрном фоне, кроп 4:5 (1200×1500)",
+    "is_stock_illustration": true
+  },
+  {
+    "scope": "illustration",
+    "file": "images/illustr/banner_new_devices.jpg",
+    "category": "Баннер «Новые устройства»",
+    "source": "https://www.pexels.com/photo/25839639/",
+    "author": "Chaitanya Jadhav",
+    "license": "Pexels License",
+    "content": "Смартфон, смарт-часы и наушники в тёмной студийной раскладке на чёрном фоне",
+    "is_stock_illustration": true
+  },
+  {
+    "scope": "illustration",
+    "file": "images/illustr/banner_used_devices.jpg",
+    "category": "Баннер «Б/у устройства на витрине»",
+    "source": "https://www.pexels.com/photo/9528216/",
+    "author": "Pew Nguyen",
+    "license": "Pexels License",
+    "content": "Смарт-часы, беспроводные наушники и зарядное устройство на чёрном фоне",
+    "is_stock_illustration": true
+  },
+  {
+    "scope": "illustration",
+    "file": "images/illustr/banner_deal.jpg",
+    "category": "Баннер «Сделка — около 15 минут»",
+    "source": "https://www.pexels.com/photo/13469804/",
+    "author": "Ali Revango",
+    "license": "Pexels License",
+    "content": "Смартфон крупным планом в тёмной студии",
+    "is_stock_illustration": true
+  },
+  {
+    "scope": "illustration",
+    "file": "images/illustr/bu_gadgets.jpg",
+    "category": "Страница «Б/у витрина»",
+    "source": "https://www.pexels.com/photo/7989742/",
+    "author": "Carlos Jairo (@cjanimus)",
+    "license": "Pexels License",
+    "content": "Смартфон, геймпад и аксессуары в плоской раскладке на чёрном фоне",
+    "is_stock_illustration": true
+  },
+  {
+    "scope": "illustration",
+    "file": "images/illustr/bu_watch.jpg",
+    "category": "Страница «Б/у витрина»",
+    "source": "https://www.pexels.com/photo/437038/",
+    "author": "Torsten Dettlaff",
+    "license": "Pexels License",
+    "content": "Смарт-часы крупным планом в тёмной студии",
+    "is_stock_illustration": true
+  },
+  {
+    "scope": "illustration",
+    "file": "images/illustr/bu_camera.jpg",
+    "category": "Страница «Б/у витрина»",
+    "source": "https://www.pexels.com/photo/5198383/",
+    "author": "Mohammad Yasir",
+    "license": "Pexels License",
+    "content": "Камера, наушники, блокнот и смарт-часы на тёмном столе",
+    "is_stock_illustration": true
+  },
+  {
+    "scope": "illustration",
+    "file": "images/illustr/bu_earbuds.jpg",
+    "category": "Страница «Б/у витрина»",
+    "source": "https://www.pexels.com/photo/8024034/",
+    "author": "Jatin Jangid",
+    "license": "Pexels License",
+    "content": "Беспроводные наушники и зарядный кейс на чёрном фоне",
+    "is_stock_illustration": true
+  }
+]

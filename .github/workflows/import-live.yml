@@ -1,0 +1,30 @@
+name: Import live site build (manual)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/new-site
+          fetch-depth: 1
+      - name: Import from live Pages build
+        run: |
+          set -euo pipefail
+          BASE=https://dv-store.spru.site
+          FILES="index.html uslugi.html akcii.html catalog/smartfony.html catalog/planshety.html catalog/aksessuary.html catalog/bu.html assets/js/catalog.js assets/js/products.js docs/privacy.html docs/consent.html docs/terms.html"
+          for f in $FILES; do
+            mkdir -p "$(dirname "$f")"
+            curl -fsSL "$BASE/$f" -o "$f"
+            sed -i -e 's#<script src="https://spru.site/badge.js"[^>]*></script>##' -e 's#<input type="text" name="_gotcha"[^>]*>##' "$f"
+          done
+          git config user.name "spru-bot"
+          git config user.email "spru-bot@users.noreply.github.com"
+          git add -A
+          git diff --staged --quiet || (git commit -m "feat: update D&V STORE site build" && git push origin feature/new-site)
